@@ -8,9 +8,12 @@
 
 <p align="center">
   <a href="https://jogakbo.github.io"><b>홈페이지</b></a> ·
-  <a href="#처음-쓰는-분께">처음 쓰는 분께</a> ·
-  <a href="#조각보를-이루는-부품">부품(저장소)</a> ·
-  <a href="mailto:jogakbo.dev@gmail.com">문의</a>
+  <a href="https://jogakbo.github.io/guide/">시작하기</a> ·
+  <a href="https://jogakbo.github.io/examples/">활용 예시</a> ·
+  <a href="https://jogakbo.github.io/research/">연구</a> ·
+  <a href="https://jogakbo.github.io/news/">소식</a> ·
+  <a href="https://jogakbo.github.io/contact/">문의</a> ·
+  <a href="#조각보를-이루는-부품">부품(저장소)</a>
 </p>
 
 <p align="center">
@@ -62,7 +65,7 @@
 |---|---|
 | [**brainforge-mcp**](https://github.com/jogakbo/brainforge-mcp): 조각보의 지식 부품. 내 마크다운 노트를 AI가 검색하고 줄 번호까지 인용하게 해 줍니다.<br>`uvx brainforge-mcp init ~/my-brain` | 보보와 스튜디오를 한 번에 설치하는 판<br>부서를 목적별로 새로 만드는 기능, 팀 구성 템플릿 공유 |
 
-설치판이 나오면 이 페이지와 [홈페이지](https://jogakbo.github.io)에 먼저 알립니다. 소식을 받으려면 이 조직의 저장소를 Watch 해 주세요.
+더 자세한 안내는 홈페이지의 [시작하기](https://jogakbo.github.io/guide/)에, 쓰임새는 [활용 예시](https://jogakbo.github.io/examples/)에 있습니다. 설치판이 나오면 [소식](https://jogakbo.github.io/news/)에 먼저 알립니다.
 
 ## 조각보를 이루는 부품
 
@@ -99,7 +102,7 @@
 
 ## 의견 보내기
 
-틀린 곳이나 궁금한 점은 각 저장소의 Issues에 남기시거나 [jogakbo.dev@gmail.com](mailto:jogakbo.dev@gmail.com)으로 보내 주세요. 한국어도, 영어도 좋습니다.
+틀린 곳이나 궁금한 점은 각 저장소의 Issues에 남기시거나 [jogakbo.dev@gmail.com](mailto:jogakbo.dev@gmail.com)으로 보내 주세요. 한국어도, 영어도 좋습니다. 자세한 방법은 [문의](https://jogakbo.github.io/contact/), 이용 조건은 [약관과 개인정보](https://jogakbo.github.io/terms/)에 있습니다.
 
 ---
 
