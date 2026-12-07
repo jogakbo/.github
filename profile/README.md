@@ -43,12 +43,27 @@
 4. **근거 확인:** 논문 번호, 링크, 인용문이 실제 자료에 있는지 모델에게 묻지 않고 프로그램이 대조합니다.
 5. **내가 결재:** 파일 저장이나 외부 공개처럼 PC 바깥에 영향을 주는 일은 내가 승인해야 진행됩니다.
 
+### 사랑방과 프로젝트는 하는 일이 다릅니다
+
+여러 에이전트와 함께하는 곳이 두 군데 있습니다. **사랑방은 생각을 나누는 곳**이고, **프로젝트는 일을 맡겨 결과물을 받는 곳**입니다.
+
+| | 사랑방 | 프로젝트 |
+|---|---|---|
+| 언제 | 정하기 애매한 일을 두고 여러 의견을 듣고 싶을 때 | 할 일이 정해졌고 문서·코드 같은 결과물이 필요할 때 |
+| 누가 | 내가 고른 에이전트 2~4명이 말로 주고받습니다 | 스튜디오의 부서들이 초안, 검사, 검토, 근거 대조를 거칩니다 |
+| 어떻게 | 첫 답은 각자 따로, 그다음 차례로 반론하거나 보탭니다(최대 세 바퀴). 도중에 끼어들 수 있습니다 | 계획을 결재받은 뒤 단계별로 진행하고, 대시보드에 진행 상황이 보입니다 |
+| 끝에 받는 것 | 결론, 남은 이견, 내가 정할 것을 묶은 정리 한 장 | 검토를 통과한 산출물과 단계별 기록 |
+| 바깥 일 | 하지 않습니다. 웹 검색·파일 저장 없이 말로만 나눕니다 | 필요하면 합니다. 저장·공개는 결재를 거칩니다 |
+| 모델 | 사랑방 안에서 에이전트마다 고릅니다 | 모델 설정에서 부서·프로젝트마다 고릅니다 |
+
+사랑방에서 할 일이 정해지면 정리 카드의 **프로젝트로 맡기기**로 넘깁니다. 대화 내용이 프로젝트의 출발점이 되고, 착수는 결재한 뒤에 합니다. 대화가 길어지면 **멈추기**로 쓰던 답까지 바로 끊습니다.
+
 ### 내 팀으로 바꾸기
 
 스튜디오의 부서와 에이전트는 정해진 팀이 아니라 **출발점**입니다.
 
 - 에이전트를 더하거나 빼고, 이름·역할·지시문·성격을 바꿀 수 있습니다.
-- 부서, 프로젝트, 보보마다 쓸 AI 모델을 따로 고릅니다. 무료 클라우드 모델, 내 PC의 로컬 모델, API 키, 구독 플랜 가운데에서 고릅니다.
+- 부서, 프로젝트, 보보마다 쓸 AI 모델을 따로 고릅니다. 내 PC의 로컬 모델(기본), 내 계정으로 연결한 무료 사용량, API 키, 구독 플랜 가운데에서 고릅니다.
 - 위키에 자료를 쌓으면 팀 전체가 그 자료를 근거로 씁니다.
 
 ### 조각보가 지키는 약속
@@ -106,4 +121,4 @@
 
 ---
 
-<sub>**Jogakbo** (a Korean patchwork wrapping cloth) is a personal AI team that runs on your own PC. You ask the assistant, Bobo, in a dashboard or a messenger; Bobo reads the web, your wiki and papers, and hands larger jobs to a studio of agents that draft and review each other's work with numbered evidence. Citations are checked by code, not by a model, and anything that leaves the machine waits for your approval. The repositories here are the parts of one service: secretary (Bobo), studio (the agent team), knowledge-base and brainforge-mcp (knowledge), and papers (measurements). The installable bundle is in preparation; brainforge-mcp is available now on PyPI. Contact: jogakbo.dev@gmail.com.</sub>
+<sub>**Jogakbo** (a Korean patchwork wrapping cloth) is a personal AI team that runs on your own PC. You ask the assistant, Bobo, in a dashboard or a messenger; Bobo reads the web, your wiki and papers, and hands larger jobs to a studio of agents that draft and review each other's work with numbered evidence. Two places involve several agents: the Sarangbang room is for talking a question through (two to four agents discuss and you get a summary of conclusions, open disagreements and decisions left to you; it takes no outside actions), while a Project is for getting a deliverable (departments plan, draft, review and check evidence, with approval before anything leaves the machine). Citations are checked by code, not by a model, and anything that leaves the machine waits for your approval. The repositories here are the parts of one service: secretary (Bobo), studio (the agent team), knowledge-base and brainforge-mcp (knowledge), and papers (measurements). The installable bundle is in preparation; brainforge-mcp is available now on PyPI. Contact: jogakbo.dev@gmail.com.</sub>
