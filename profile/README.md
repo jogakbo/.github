@@ -3,7 +3,7 @@
 
 <p align="center">
   <b>조각보는 내 PC에서 돌아가는 나만의 AI 팀입니다.</b><br>
-  말로 일을 맡기면 비서와 에이전트 팀이 자료를 찾아 읽고, 근거를 달아 결과를 돌려드립니다.
+  일을 맡기면 에이전트 팀이 자료를 찾아 읽고 근거를 달아 결과를 돌려드립니다. 궁금한 것은 비서 보보에게 물으면 됩니다.
 </p>
 
 <p align="center">
@@ -33,12 +33,12 @@
 
 ## 처음 쓰는 분께
 
-조각보에서는 **보보**(비서)에게 말을 걸면 됩니다. 나머지는 조각보가 나눠서 처리합니다.
+궁금한 것은 **보보**(비서)에게 묻고, 결과물이 필요한 일은 스튜디오 맨 위 **「＋ 새 프로젝트」**로 맡깁니다. 나머지는 조각보가 나눠서 처리합니다.
 
 <img src="https://raw.githubusercontent.com/jogakbo/.github/main/profile/how.png" alt="쓰는 흐름: 말로 맡기기, 보보가 찾아 읽기, 팀이 초안과 검토, 기계 대조, 사람이 결재" width="100%">
 
-1. **말로 맡기기:** 대시보드 화면이나 메신저(텔레그램·디스코드)에서 보보에게 할 일을 적습니다.
-2. **찾아 읽기:** 보보가 웹, 내 위키, 논문을 직접 읽습니다. 큰 일이면 스튜디오에 프로젝트로 넘깁니다.
+1. **맡기기:** 대시보드 맨 위 「＋ 새 프로젝트」에 할 일을 적습니다. 메신저(텔레그램·디스코드)에서는 보보에게 `/맡기기`로 보냅니다. 대시보드의 보보 대화는 묻고 답하는 곳이라 일을 맡기지 않습니다.
+2. **계획과 찾아 읽기:** 오케스트레이터가 일을 부서별로 나눈 계획을 내고, 착수를 승인하면 부서가 위키에서 근거를 찾아 읽습니다.
 3. **팀이 초안과 검토:** 스튜디오의 담당 에이전트가 초안을 쓰고, 다른 에이전트가 검토합니다. 대시보드에서 누가 무엇을 하는지 볼 수 있습니다.
 4. **근거 확인:** 논문 번호, 링크, 인용문이 실제 자료에 있는지 모델에게 묻지 않고 프로그램이 대조합니다.
 5. **내가 결재:** 파일 저장이나 외부 공개처럼 PC 바깥에 영향을 주는 일은 내가 승인해야 진행됩니다.
@@ -66,8 +66,17 @@
 - 부서, 프로젝트, 보보마다 쓸 AI 모델을 따로 고릅니다. 내 PC의 로컬 모델(기본), 내 계정으로 연결한 무료 사용량, API 키, 구독 플랜 가운데에서 고릅니다.
 - 위키에 자료를 쌓으면 팀 전체가 그 자료를 근거로 씁니다.
 
+### 보보는 두 가지입니다
+
+| | 기본 보보 | 확장 보보 |
+|---|---|---|
+| 필요한 것 | 스튜디오 설치만 | [Hermes Agent](https://github.com/NousResearch/hermes-agent) 연결 |
+| 할 수 있는 것 | 대화, 위키 근거를 찾아 답에 붙이기, 첨부 파일 읽기 | 여기에 더해 웹 검색·웹 읽기 같은 도구와 스킬, 텔레그램·디스코드 |
+| 막히면 | 한국어로 이유 한 줄과 다시·다른 모델로 버튼 | 30초가 넘으면 기본 보보로 답 받기. Hermes가 꺼지면 기본 보보가 이어 받습니다 |
+
 ### 조각보가 지키는 약속
 
+- 거짓을 말하지 않고, 잘못 찾지 않는 것을 기본 틀로 삼습니다. 보보의 답 속 인용, 수치, "없다"는 말을 프로그램이 위키 근거와 대조해, 확인하지 못한 곳에 표시를 붙입니다. 다른 대상의 숫자를 가져오는 실수처럼 아직 못 잡는 것도 있어서 [측정 노트](https://jogakbo.github.io/research/truthful/)에 그대로 적었습니다.
 - 근거가 없으면 지어내지 않고 멈춥니다.
 - 내가 고른 모델이 막혀도 다른 모델로 몰래 바꾸지 않습니다.
 - 로컬 모델에 맡긴 일은 PC 밖으로 보내지 않습니다.
@@ -78,7 +87,7 @@
 
 | 지금 바로 | 준비 중 |
 |---|---|
-| [**조각보 스튜디오 설치판**](https://github.com/jogakbo/jogakbo-studio/releases/latest) (v0.1.7): zip을 받아 풀고 `install.ps1`을 실행합니다. Windows 10 이상, Python 3.11 이상. 리눅스·Docker도 됩니다. 스튜디오 안의 보보는 Hermes 없이도 대화하고 위키 근거를 붙여 답합니다.<br>[**brainforge-mcp**](https://github.com/jogakbo/brainforge-mcp): 조각보의 지식 부품. 내 마크다운 노트를 AI가 검색하고 줄 번호까지 인용하게 해 줍니다.<br>`uvx brainforge-mcp init ~/my-brain` | 메신저 비서 보보의 설정(secretary)<br>만드는 사람의 논문 위키(knowledge-base)<br>팀 구성 템플릿 공유 |
+| [**조각보 스튜디오 설치판**](https://github.com/jogakbo/jogakbo-studio/releases/latest) (v0.1.7): zip을 받아 풀고 `install.ps1`을 실행합니다. Windows 10 이상, Python 3.11 이상. 리눅스·Docker도 됩니다. 스튜디오 안의 기본 보보는 Hermes 없이도 대화하고 위키 근거를 붙여 답합니다.<br>[**brainforge-mcp**](https://github.com/jogakbo/brainforge-mcp): 조각보의 지식 부품. 내 마크다운 노트를 AI가 검색하고 줄 번호까지 인용하게 해 줍니다.<br>`uvx brainforge-mcp init ~/my-brain` | 메신저 비서 보보의 설정(secretary)<br>만드는 사람의 논문 위키(knowledge-base)<br>팀 구성 템플릿 공유 |
 
 처음이면 홈페이지의 [처음 1시간](https://jogakbo.github.io/guide/first-hour/)을 따라 해 보세요. 더 자세한 안내는 [시작하기](https://jogakbo.github.io/guide/)에, 쓰임새는 [활용 예시](https://jogakbo.github.io/examples/)에 있습니다. 새 버전은 [소식](https://jogakbo.github.io/news/)에 먼저 알립니다.
 
@@ -121,4 +130,4 @@
 
 ---
 
-<sub>**Jogakbo** (a Korean patchwork wrapping cloth) is a personal AI team that runs on your own PC. You ask the assistant, Bobo, in a dashboard or a messenger; Bobo reads the web, your wiki and papers, and hands larger jobs to a studio of agents that draft and review each other's work with numbered evidence. Two places involve several agents: the Sarangbang room is for talking a question through (two to four agents discuss and you get a summary of conclusions, open disagreements and decisions left to you; it takes no outside actions), while a Project is for getting a deliverable (departments plan, draft, review and check evidence, with approval before anything leaves the machine). Citations are checked by code, not by a model, and anything that leaves the machine waits for your approval. The repositories here are the parts of one service: secretary (Bobo), studio (the agent team), knowledge-base and brainforge-mcp (knowledge), and papers (measurements). The studio installer is available now (v0.1.7, Windows, Linux and Docker) and includes a basic Bobo that answers with wiki evidence without Hermes; brainforge-mcp is on PyPI. The messenger assistant setup and the papers wiki are still personal. Contact: jogakbo.dev@gmail.com.</sub>
+<sub>**Jogakbo** (a Korean patchwork wrapping cloth) is a personal AI team that runs on your own PC. You give work through one entry point, "+ New project" at the top of the dashboard (or /맡기기 from a messenger), and a studio of agents plans, drafts and reviews each other's work with numbered evidence. Bobo, the assistant, answers questions: the basic Bobo comes with the studio and answers from your wiki, and connecting Hermes Agent adds web tools and messengers. Code checks the quotes, numbers and "not found" claims in Bobo's answers against the wiki evidence. Two places involve several agents: the Sarangbang room is for talking a question through (two to four agents discuss and you get a summary of conclusions, open disagreements and decisions left to you; it takes no outside actions), while a Project is for getting a deliverable (departments plan, draft, review and check evidence, with approval before anything leaves the machine). Citations are checked by code, not by a model, and anything that leaves the machine waits for your approval. The repositories here are the parts of one service: secretary (Bobo), studio (the agent team), knowledge-base and brainforge-mcp (knowledge), and papers (measurements). The studio installer is available now (v0.1.7, Windows, Linux and Docker) and includes a basic Bobo that answers with wiki evidence without Hermes; brainforge-mcp is on PyPI. The messenger assistant setup and the papers wiki are still personal. Contact: jogakbo.dev@gmail.com.</sub>
