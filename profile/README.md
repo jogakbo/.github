@@ -74,13 +74,13 @@
 
 ### 지금 쓸 수 있는 것
 
-조각보는 지금 **개인용으로 먼저 다듬는 단계**입니다. 누구나 내려받아 설치하는 판은 아직 준비 중입니다.
+조각보는 **개인용으로 먼저 다듬는 단계**입니다. 스튜디오 설치판은 누구나 내려받아 쓸 수 있습니다.
 
 | 지금 바로 | 준비 중 |
 |---|---|
-| [**brainforge-mcp**](https://github.com/jogakbo/brainforge-mcp): 조각보의 지식 부품. 내 마크다운 노트를 AI가 검색하고 줄 번호까지 인용하게 해 줍니다.<br>`uvx brainforge-mcp init ~/my-brain` | 보보와 스튜디오를 한 번에 설치하는 판<br>부서를 목적별로 새로 만드는 기능, 팀 구성 템플릿 공유 |
+| [**조각보 스튜디오 설치판**](https://github.com/jogakbo/jogakbo-studio/releases/latest) (v0.1.7): zip을 받아 풀고 `install.ps1`을 실행합니다. Windows 10 이상, Python 3.11 이상. 리눅스·Docker도 됩니다. 스튜디오 안의 보보는 Hermes 없이도 대화하고 위키 근거를 붙여 답합니다.<br>[**brainforge-mcp**](https://github.com/jogakbo/brainforge-mcp): 조각보의 지식 부품. 내 마크다운 노트를 AI가 검색하고 줄 번호까지 인용하게 해 줍니다.<br>`uvx brainforge-mcp init ~/my-brain` | 메신저 비서 보보의 설정(secretary)<br>만드는 사람의 논문 위키(knowledge-base)<br>팀 구성 템플릿 공유 |
 
-더 자세한 안내는 홈페이지의 [시작하기](https://jogakbo.github.io/guide/)에, 쓰임새는 [활용 예시](https://jogakbo.github.io/examples/)에 있습니다. 설치판이 나오면 [소식](https://jogakbo.github.io/news/)에 먼저 알립니다.
+처음이면 홈페이지의 [처음 1시간](https://jogakbo.github.io/guide/first-hour/)을 따라 해 보세요. 더 자세한 안내는 [시작하기](https://jogakbo.github.io/guide/)에, 쓰임새는 [활용 예시](https://jogakbo.github.io/examples/)에 있습니다. 새 버전은 [소식](https://jogakbo.github.io/news/)에 먼저 알립니다.
 
 ## 조각보를 이루는 부품
 
@@ -91,8 +91,8 @@
 | 층 | 부품 | 맡는 일 | 공개 |
 |---|---|---|---|
 | 창구 · Runtime | **secretary** | 비서 보보. 메신저와 대시보드에서 말을 받고, 웹과 위키를 찾아 읽습니다. [Hermes Agent](https://github.com/NousResearch/hermes-agent) 위에서 돕니다 | 준비 중 |
-| Studio | **studio** | 에이전트 팀이 일하는 작업장. 일을 나누고, 초안을 쓰고, 서로 검토하고, 결재를 받습니다. 대시보드 화면도 여기 있습니다 | 준비 중 |
-| KB Backend | **knowledge-base** | 팀이 근거로 쓰는 위키. 논문과 개념을 정리해 둡니다 | 준비 중 |
+| Studio | [**jogakbo-studio**](https://github.com/jogakbo/jogakbo-studio) | 에이전트 팀이 일하는 작업장. 일을 나누고, 초안을 쓰고, 서로 검토하고, 결재를 받습니다. 대시보드 화면과 내 위키(지식베이스 탭)도 여기 있습니다 | ✅ 공개 · [설치판](https://github.com/jogakbo/jogakbo-studio/releases/latest) |
+| KB Backend | **knowledge-base** | 만드는 사람이 쓰는 논문 위키. 논문과 개념을 정리해 둡니다. 내 위키는 스튜디오 지식베이스 탭에서 따로 채웁니다 | 준비 중 |
 | KB Backend | [**brainforge-mcp**](https://github.com/jogakbo/brainforge-mcp) | 위키를 검색하고 인용을 대조하는 도구. 위층(보보·스튜디오)은 이 규격으로만 지식을 부릅니다 | ✅ 공개 · PyPI |
 | AI Backend | (외부 도구) | 무료 클라우드 모델 라우터와 로컬 모델(Ollama). OpenAI 호환 API로 부릅니다 | — |
 | 기록 | **papers** | 조각보를 만들며 잰 것을 코드·원자료와 함께 내는 보고서 | 준비 중 |
@@ -121,4 +121,4 @@
 
 ---
 
-<sub>**Jogakbo** (a Korean patchwork wrapping cloth) is a personal AI team that runs on your own PC. You ask the assistant, Bobo, in a dashboard or a messenger; Bobo reads the web, your wiki and papers, and hands larger jobs to a studio of agents that draft and review each other's work with numbered evidence. Two places involve several agents: the Sarangbang room is for talking a question through (two to four agents discuss and you get a summary of conclusions, open disagreements and decisions left to you; it takes no outside actions), while a Project is for getting a deliverable (departments plan, draft, review and check evidence, with approval before anything leaves the machine). Citations are checked by code, not by a model, and anything that leaves the machine waits for your approval. The repositories here are the parts of one service: secretary (Bobo), studio (the agent team), knowledge-base and brainforge-mcp (knowledge), and papers (measurements). The installable bundle is in preparation; brainforge-mcp is available now on PyPI. Contact: jogakbo.dev@gmail.com.</sub>
+<sub>**Jogakbo** (a Korean patchwork wrapping cloth) is a personal AI team that runs on your own PC. You ask the assistant, Bobo, in a dashboard or a messenger; Bobo reads the web, your wiki and papers, and hands larger jobs to a studio of agents that draft and review each other's work with numbered evidence. Two places involve several agents: the Sarangbang room is for talking a question through (two to four agents discuss and you get a summary of conclusions, open disagreements and decisions left to you; it takes no outside actions), while a Project is for getting a deliverable (departments plan, draft, review and check evidence, with approval before anything leaves the machine). Citations are checked by code, not by a model, and anything that leaves the machine waits for your approval. The repositories here are the parts of one service: secretary (Bobo), studio (the agent team), knowledge-base and brainforge-mcp (knowledge), and papers (measurements). The studio installer is available now (v0.1.7, Windows, Linux and Docker) and includes a basic Bobo that answers with wiki evidence without Hermes; brainforge-mcp is on PyPI. The messenger assistant setup and the papers wiki are still personal. Contact: jogakbo.dev@gmail.com.</sub>
