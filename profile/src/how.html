@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<!-- how.png 원본. 다시 그리기: profile/src/render.ps1 (Edge headless, 1280x680 @2x = 2560x1360) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=IBM+Plex+Sans+KR:wght@400;500;600&display=block" rel="stylesheet">
+<style>
+  :root {
+    --bg: #faefe4; --card: #fffdf9; --line: #efdccb; --ink: #35221c; --soft: #6e5a50;
+    --c1: #e8807a; --c2: #6b9bd6; --c3: #86b99c; --c4: #a993d4; --c5: #f2bf63; --c6: #e3a1c1;
+    --t1: #fbe3e0; --t2: #dde7f5; --t3: #e1efe7; --t4: #ebe5f6; --t5: #fbefd8;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0 }
+  html, body { width: 1280px; height: 680px; overflow: hidden }
+  body { background: var(--bg); color: var(--ink); font-family: "IBM Plex Sans KR", "Noto Sans KR", sans-serif;
+         word-break: keep-all; position: relative; -webkit-font-smoothing: antialiased }
+  h1 { position: absolute; left: 64px; top: 46px; font: 400 46px/1.1 "Jua", sans-serif; letter-spacing: -0.5px }
+  .lead { position: absolute; left: 64px; top: 112px; font-size: 21px; color: var(--soft) }
+  .row { position: absolute; left: 64px; right: 64px; top: 182px; height: 288px; display: flex; align-items: stretch; gap: 0 }
+  .card { position: relative; flex: 1 1 0; background: var(--card); border: 1.5px solid var(--line); border-radius: 22px;
+          box-shadow: 0 6px 16px rgba(120, 80, 50, .06); padding: 52px 18px 16px; text-align: center }
+  .card.wide { flex-grow: 1.36 }
+  .sep { width: 36px; display: flex; align-items: center; justify-content: center; color: #b9a596; font-size: 22px }
+  .num { position: absolute; left: 18px; top: -15px; width: 32px; height: 32px; border-radius: 50%; color: #fff;
+         font: 600 16px/32px "IBM Plex Sans KR", sans-serif; text-align: center }
+  .icon { height: 82px; display: flex; align-items: center; justify-content: center; margin-top: -24px; margin-bottom: 10px }
+  h2 { font: 400 25px/1.2 "Jua", sans-serif; margin-bottom: 10px }
+  .card p { font-size: 15.5px; line-height: 1.6; color: var(--soft) }
+  .chips { margin-top: 9px; display: flex; flex-wrap: wrap; gap: 6px; justify-content: center }
+  .chip { font-size: 13px; padding: 2px 10px; border-radius: 999px }
+  .chip.add { border: 1.5px dashed #c9b3a3; color: var(--soft); background: transparent }
+  .notes { position: absolute; left: 64px; right: 64px; top: 505px; height: 114px; display: flex; gap: 18px }
+  .note { flex: 1 1 0; border-radius: 20px; padding: 18px 20px 0 92px; position: relative }
+  .note .ic { position: absolute; left: 22px; top: 33px; width: 46px; height: 46px; border-radius: 13px; background: rgba(255,255,255,.75);
+              display: flex; align-items: center; justify-content: center }
+  .note h3 { font: 400 22px/1.2 "Jua", sans-serif; margin-bottom: 6px }
+  .note p { font-size: 15.5px; line-height: 1.5; color: #4b3a33 }
+  .stripe { position: absolute; left: 0; right: 0; bottom: 0; height: 14px; display: flex }
+  .stripe i { display: block; height: 100% }
+</style>
+</head>
+<body>
+  <h1>조각보는 이렇게 일합니다</h1>
+  <div class="lead">작은 모델과 도구를 이어 붙이되, 확인할 수 있는 것은 기계가 먼저 확인합니다</div>
+
+  <div class="row">
+    <div class="card">
+      <div class="num" style="background:var(--c1)">1</div>
+      <div class="icon">
+        <svg width="62" height="56" viewBox="0 0 62 56"><rect x="2" y="4" width="58" height="38" rx="14" fill="var(--t1)"/><path d="M14 40 L10 54 L26 41 Z" fill="var(--t1)"/>
+          <circle cx="19" cy="23" r="4" fill="var(--c1)"/><circle cx="31" cy="23" r="4" fill="var(--c1)"/><circle cx="43" cy="23" r="4" fill="var(--c1)"/></svg>
+      </div>
+      <h2>말로 맡기기</h2>
+      <p>「+ 새 프로젝트」에 적거나, 메신저로 보보에게 맡깁니다</p>
+    </div>
+    <div class="sep">›</div>
+    <div class="card">
+      <div class="num" style="background:var(--c2)">2</div>
+      <div class="icon"><img src="bobo.png" alt="" style="height:92px;margin-top:-6px"></div>
+      <h2>찾아 읽기</h2>
+      <p>계획을 승인하면 위키·논문·웹에서 근거를 찾아 읽습니다</p>
+    </div>
+    <div class="sep">›</div>
+    <div class="card wide">
+      <div class="num" style="background:var(--c3)">3</div>
+      <div class="icon">
+        <svg width="84" height="58" viewBox="0 0 84 58"><rect x="2" y="2" width="24" height="24" rx="6" fill="var(--c2)"/><rect x="30" y="2" width="24" height="24" rx="6" fill="var(--c5)"/><rect x="58" y="2" width="24" height="24" rx="6" fill="var(--c3)"/>
+          <rect x="16" y="32" width="24" height="24" rx="6" fill="var(--c1)"/><rect x="44" y="32" width="24" height="24" rx="6" fill="none" stroke="#c9b3a3" stroke-width="2" stroke-dasharray="4 3"/>
+          <path d="M56 38 v12 M50 44 h12" stroke="#b9a596" stroke-width="2.4" stroke-linecap="round"/></svg>
+      </div>
+      <h2>부서가 초안·검토</h2>
+      <p>내가 꾸린 부서가 초안을 쓰고, 다른 에이전트가 검토합니다</p>
+      <div class="chips">
+        <span class="chip" style="background:var(--t2)">예: 연구</span>
+        <span class="chip" style="background:var(--t5)">글쓰기</span>
+        <span class="chip" style="background:var(--t3)">개발</span>
+        <span class="chip add">＋ 부서 만들기</span>
+      </div>
+    </div>
+    <div class="sep">›</div>
+    <div class="card">
+      <div class="num" style="background:var(--c4)">4</div>
+      <div class="icon">
+        <svg width="64" height="64" viewBox="0 0 64 64"><rect x="6" y="4" width="40" height="50" rx="7" fill="var(--t4)"/>
+          <path d="M14 17 h24 M14 26 h24 M14 35 h16" stroke="var(--c4)" stroke-width="3.2" stroke-linecap="round"/>
+          <circle cx="47" cy="45" r="13" fill="var(--c4)"/><path d="M41 45 l4.5 4.5 l8 -9" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h2>기계 대조</h2>
+      <p>수치·이름·인용을 근거 줄과 프로그램이 대조합니다</p>
+    </div>
+    <div class="sep">›</div>
+    <div class="card">
+      <div class="num" style="background:var(--c5)">5</div>
+      <div class="icon">
+        <svg width="56" height="56" viewBox="0 0 56 56"><rect x="2" y="2" width="52" height="52" rx="12" fill="var(--t5)"/>
+          <circle cx="28" cy="28" r="14" fill="none" stroke="#d99a2b" stroke-width="3.6"/><path d="M21 28 l5 5 l9 -10" stroke="#d99a2b" stroke-width="3.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h2>사람이 결재</h2>
+      <p>저장·공개처럼 바깥에 하는 일은 내가 승인합니다</p>
+    </div>
+  </div>
+
+  <div class="notes">
+    <div class="note" style="background:var(--t2)">
+      <div class="ic"><svg width="22" height="22" viewBox="0 0 22 22"><rect x="3" y="2" width="16" height="18" rx="3" fill="none" stroke="#3f6aa6" stroke-width="2.4"/><path d="M11 7 v6 M11 16.5 v.5" stroke="#3f6aa6" stroke-width="2.6" stroke-linecap="round"/></svg></div>
+      <h3>확인 못 한 것은 표시합니다</h3>
+      <p>근거에 없는 수치·이름은 ‘확인 못 함’으로 적고, 자료가 없으면 없다고 말합니다</p>
+    </div>
+    <div class="note" style="background:var(--t3)">
+      <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="#3d7a5c" stroke-width="2.6"/><circle cx="12" cy="12" r="3.6" fill="#3d7a5c"/></svg></div>
+      <h3>고른 모델은 그대로</h3>
+      <p>직접 고른 모델이 막히면 다른 모델로 몰래 바꾸지 않고 알립니다</p>
+    </div>
+    <div class="note" style="background:var(--t1)">
+      <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24"><path d="M3 11 L12 3 L21 11 V21 H3 Z" fill="#c0473c"/></svg></div>
+      <h3>로컬은 PC 안에서</h3>
+      <p>로컬 모델을 고른 일은 PC 밖으로 보내지 않습니다</p>
+    </div>
+  </div>
+
+  <div class="stripe">
+    <i style="width:23%;background:var(--c2)"></i><i style="width:8%;background:var(--c5)"></i><i style="width:15%;background:var(--c3)"></i>
+    <i style="width:31%;background:var(--c1)"></i><i style="width:8%;background:var(--c4)"></i><i style="width:15%;background:var(--c6)"></i>
+  </div>
+</body>
+</html>
